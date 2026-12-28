@@ -19,7 +19,7 @@ importers:
         version: 9.0.0(stylelint@18.3.0)
     devDependencies:
       stylelint:
-        specifier: ^18.2.0
+        specifier: ^18.3.0
         version: 18.3.0
 
 packages:
